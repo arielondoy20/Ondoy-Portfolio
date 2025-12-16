@@ -1,0 +1,36 @@
+ body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        header {
+            background-color: #c98c6f;
+            width: 100%;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 40px;
+            margin: 0;
+        }
+        .main {
+            display: flex;
+            width: 100%;
+        }
+        .left {
+            width: 10%;
+            background-color: #ffd43b;
+            padding: 100px;
+        }
+        
+        
+        .profile-pic {
+            width: 1350px;
+            height: 1000px;
+           
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+       
